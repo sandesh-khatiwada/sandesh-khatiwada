@@ -27,7 +27,7 @@ I'm a passionate software developer from Nepal. I specialize in building robust 
 ---
 
 ## GitHub Stats  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=the-mayguy&layout=compact&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandesh-khatiwada&layout=compact&theme=tokyonight)  
 
 ---
 
